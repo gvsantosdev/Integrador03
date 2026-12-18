@@ -64,10 +64,5 @@ O campo do formulário recebe o valor. No envio, PessoaFormOO converte a data pa
 
 Outlet indica onde o elemento da rota filha será renderizado dentro de MainLayout. Assim, cabeçalho, menu e rodapé permanecem compartilhados durante a navegação entre telas.
 
-## Referências de estudo
 
-- [BFD_JS_OO](https://github.com/vaguettibfd/BFD_JS_OO) — classes e relacionamentos do domínio.
-- [ebook_reactjs](https://github.com/vaguettibfd/ebook_reactjs) — componentes de cadastro e integração React.
-- [ReactJS Básico](https://reactbook.incluc0de.com.br/docs/intro) — componentes, formulários e CRUD com armazenamento local.
-- [JavaScript e Orientação a Objetos](https://js-oo-ebook.vercel.app) — encapsulamento, herança, relacionamentos e DAO.
 
