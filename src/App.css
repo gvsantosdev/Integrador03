@@ -1,0 +1,31 @@
+.shell { min-height: 100vh; padding-top: 64px; background: #f1f5f3; }
+.topbar { position: fixed; inset: 0 0 auto; z-index: 10; height: 64px; padding: 0 max(24px, calc((100vw - 1120px) / 2)); display: flex; align-items: center; justify-content: space-between; background: #123c36; box-shadow: 0 2px 12px #123c3626; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: white; font-weight: 750; font-size: 21px; letter-spacing: -.7px; white-space: nowrap; }
+.brand:hover { color: white; }
+.brand-light { color: #9bd6c8; font-weight: 500; }
+.brand-icon { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: #27796c; color: #e2fff5; font-size: 19px; }
+.desktop-menu .ant-menu { background: transparent; border: 0; line-height: 62px; }
+.mobile-menu { display: none; color: white; }
+.content { width: min(1120px, 100%); margin: 0 auto; padding: 32px 24px 48px; }
+.page-card { border: 1px solid #d9e5df; border-radius: 16px; box-shadow: 0 8px 28px #18332f0b; }
+.page-card > .ant-card-body { padding: clamp(20px, 4vw, 44px); }
+.eyebrow { font-size: 11px; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; color: #176b62; }
+h1 { margin: 8px 0 5px; font-size: clamp(27px, 4vw, 38px); color: #18332f; letter-spacing: -.045em; line-height: 1.18; }
+h2 { margin: 0 0 16px; font-size: 19px; color: #244b42; letter-spacing: -.025em; }
+.intro { color: #526b63; margin: 0 0 28px; }
+section { border-top: 1px solid #e0e9e4; padding: 22px 0 8px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.form-grid .ant-picker, .form-grid .ant-select { width: 100%; }
+.form-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.phone-row { display: flex; flex-wrap: wrap; }
+.list-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+.list-controls .ant-input-search { width: min(300px, 100%); }
+.footer { background: transparent; text-align: center; color: #587168; font-size: 13px; margin-top: auto; }
+@media (max-width: 700px) {
+  .desktop-menu { display: none; }
+  .mobile-menu { display: inline-flex; }
+  .content { padding: 18px 12px 32px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .topbar { padding: 0 16px; }
+}
+

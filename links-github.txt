@@ -1,0 +1,3 @@
+Exercício Integrador 03 — CRUD de Pessoas Físicas e Jurídicas
+Repositório da solução no GitHub: pendente de publicação.
+Os dois enunciados foram implementados no mesmo projeto.
