@@ -14,7 +14,7 @@ export default function MainLayout() {
   const selecionado = pathname === '/cadastrar' ? '/cadastrar' : '/listar'
   return <Layout className="shell">
     <Layout.Header className="topbar">
-      <Link className="brand" to="/cadastrar"><span className="brand-icon"><AppstoreOutlined /></span><span>Cadastro<span className="brand-light">Web</span></span></Link>
+      <Link className="brand" to="/cadastrar"><span className="brand-icon"><AppstoreOutlined /></span><span>Cadastro<span className="brand-light">Aqui</span></span></Link>
       <nav className="desktop-menu" aria-label="Navegação principal">
         <Menu theme="dark" mode="horizontal" selectedKeys={[selecionado]} items={itens} />
       </nav>
